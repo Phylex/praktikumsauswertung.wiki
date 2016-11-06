@@ -10,4 +10,5 @@ Zu diesem Zwecke wird hier ein schemata Erarbeitet, welches dann auch von der hi
   1. Nach Versuch
   2. Nach Aufgabe
   3. Nach Art der Recource (z.B. Tabelle, Bild, Graph, ect.)
+
 Durch das konsequente verfolgen dieser Grundsaetze soll Nachvollziehbarkeit und Einfachheit gewaehrleistet werden
